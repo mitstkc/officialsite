@@ -131,3 +131,13 @@
   .en_spec_q{padding:20px 20px 16px}
   .en_spec dl div{grid-template-columns:5.5em 1fr;gap:10px}
 }
+
+/* キャッチコピーをトップ画像の上に */
+.energy .en_catch_top{text-align:center;margin:56px 0 0 !important}
+.energy .en_catch_top+.en_hero{margin-top:28px !important}
+.energy .en_intro{padding-top:40px}
+@media (max-width:768px){
+  .energy .en_catch_top{margin-top:36px !important}
+  .energy .en_catch_top+.en_hero{margin-top:20px !important}
+  .energy .en_intro{padding-top:28px}
+}
