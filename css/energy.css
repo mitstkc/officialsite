@@ -115,3 +115,19 @@
   .en_future_box{grid-template-columns:1fr;gap:28px}
   .en_berry{max-width:320px}
 }
+
+/* 発電所の一覧カード */
+.en_list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0 0 8px}
+.en_card{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto;column-gap:18px;row-gap:2px;align-items:center;padding:20px 24px;border:1px solid #cfdcda;border-radius:6px;background:#fff;color:var(--en-ink);text-decoration:none;transition:background .2s,border-color .2s}
+.en_card:hover{background:var(--en-green-pale);border-color:var(--en-green)}
+.en_card_no{grid-row:1/4;font-size:40px;font-weight:100;color:var(--en-green);line-height:1}
+.en_card_name{font-size:19px;font-weight:500;letter-spacing:.05em}
+.en_card_name small{font-size:12px;font-weight:300;color:var(--en-sub);margin-left:10px}
+.en_card_meta{font-size:14px;font-weight:300}
+.en_card_status{font-size:13px;color:var(--en-green)}
+.energy .en_plant+.en_plant{margin-top:32px}
+.en_gallery3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:768px){
+  .en_list{grid-template-columns:1fr}
+  .en_gallery3{grid-template-columns:repeat(2,1fr)}
+}

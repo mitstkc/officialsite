@@ -15,9 +15,9 @@
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <meta charset="utf-8">
   <title>発電事業｜株式会社三葉ホールディングス</title>
-  <meta name="description" content="三葉グループの発電事業。千葉県市原市の営農型太陽光発電所（約99kW）で、ブルーベリー栽培と発電を両立し、つくった電気を自社ビルで使います。">
+  <meta name="description" content="三葉グループの発電事業。千葉県市原市（ブルーベリー）と栃木県宇都宮市（有機小麦）の2か所の営農型太陽光発電所で、農業と再生可能エネルギーの両立に取り組みます。">
   <meta property="og:title" content="発電事業｜株式会社三葉ホールディングス">
-  <meta property="og:description" content="電気を「使う」から「つくる」へ。市原の営農型太陽光発電所、2027年1月運転開始予定。">
+  <meta property="og:description" content="電気を「使う」から「つくる」へ。市原と宇都宮、2か所の営農型太陽光発電所。">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://www.mitsuba-inc.co.jp/images/energy/hero.jpg">
   <meta name="author" content="">
@@ -174,8 +174,24 @@ document.addEventListener('DOMContentLoaded', function () {
   <section class="en_intro">
     <img class="en_leaf" src="./images/clover_a.png" alt="" aria-hidden="true">
     <p class="en_catch">電気を「使う」から「つくる」へ</p>
-    <p class="en_lead">三葉グループは2021年に「再エネ100宣言 RE Action」に参加し、2024年4月には全所有ビルの使用電力をCO2フリーにしました。次の一歩として、自ら発電所を持ち、つくった電気を自社のビルで使う発電事業を始めます。農地の上で発電し、パネルの下では農業を続ける「営農型太陽光発電（ソーラーシェアリング）」で、地域の農業と再生可能エネルギーの両立を目指します。</p>
+    <p class="en_lead">三葉グループは2021年に「再エネ100宣言 RE Action」に参加し、2024年4月には全所有ビルの使用電力をCO2フリーにしました。次の一歩として、自ら発電所を持ち、つくった電気を自社のビルで使う発電事業を始めます。農地の上で発電し、パネルの下では農業を続ける「営農型太陽光発電（ソーラーシェアリング）」で、地域の農業と再生可能エネルギーの両立を目指します。千葉県市原市と栃木県宇都宮市の2か所で取り組んでいます。</p>
   </section>
+
+  <!-- 発電所の一覧 -->
+  <nav class="en_list" aria-label="発電所の一覧">
+    <a class="en_card" href="#ichihara">
+      <span class="en_card_no">01</span>
+      <span class="en_card_name">市原<small>千葉県市原市</small></span>
+      <span class="en_card_meta">ブルーベリー｜約99kW</span>
+      <span class="en_card_status">2027年1月 運転開始予定</span>
+    </a>
+    <a class="en_card" href="#utsunomiya">
+      <span class="en_card_no">02</span>
+      <span class="en_card_name">宇都宮<small>栃木県宇都宮市</small></span>
+      <span class="en_card_meta">有機小麦｜54.6kW</span>
+      <span class="en_card_status">2020年から稼働中</span>
+    </a>
+  </nav>
 
   <!-- 歩み -->
   <section class="en_sec">
@@ -185,15 +201,15 @@ document.addEventListener('DOMContentLoaded', function () {
       <li><span class="en_year">2024年4月</span><p>新宿三葉ビルの再エネ比率を100％にし、全所有ビルの使用電力がCO2フリーに</p></li>
       <li><span class="en_year">2025年度</span><p>千葉県市原市でブルーベリーを育てる営農型太陽光発電所を、電力の指定発電所に</p></li>
       <li><span class="en_year">2026年10月</span><p>市原市で自社所有の営農型太陽光発電所に着工</p></li>
-      <li class="en_now"><span class="en_year">2027年1月</span><p>市原の発電所が運転開始予定</p></li>
+      <li class="en_now"><span class="en_year">2027年1月</span><p>市原の発電所が運転開始予定。宇都宮市で稼働中の営農型太陽光発電所を引き継ぎ、2か所体制に</p></li>
     </ol>
   </section>
 
   <!-- 発電所 -->
-  <section class="en_sec" id="ichihara">
+  <section class="en_sec" id="plants">
     <h2 class="en_h2">私たちの発電所</h2>
 
-    <article class="en_plant">
+    <article class="en_plant" id="ichihara">
       <div class="en_plant_head">
         <p class="en_plant_no">01</p>
         <div>
@@ -252,7 +268,60 @@ document.addEventListener('DOMContentLoaded', function () {
       <p class="en_link"><a href="https://prtimes.jp/main/html/rd/p/000000395.000050516.html" target="_blank" rel="noopener">着工のプレスリリースを読む（PR TIMES）&nbsp;→</a></p>
     </article>
 
-    <!-- 宇都宮の発電所は公表後にここへ追加（en_plant をコピーして 02 に） -->
+    <article class="en_plant" id="utsunomiya">
+      <div class="en_plant_head">
+        <p class="en_plant_no">02</p>
+        <div>
+          <h3>宇都宮 営農型太陽光発電所</h3>
+          <p class="en_plant_sub">栃木県宇都宮市氷室町　｜　2020年から稼働中・2027年1月に当社が引き継ぎ予定</p>
+        </div>
+      </div>
+
+      <div class="en_figures">
+        <div><p class="en_num">54.6<small>kW</small></p><p class="en_label">太陽電池の出力<br>（発電設備の出力 41.3kW）</p></div>
+        <div><p class="en_num">約7.3<small>万kWh</small></p><p class="en_label">年間発電量<br>（2025年実績）</p></div>
+        <div><p class="en_num">6<small>年</small></p><p class="en_label">発電と営農を続けてきた<br>稼働実績</p></div>
+      </div>
+
+      <div class="en_points">
+        <div class="en_point">
+          <h4>有機小麦との両立</h4>
+          <p>パネルの下では株式会社アグロエコロジーが、有機JAS認証を受けた小麦を育てています。2020年の運転開始から6年にわたり、発電と有機栽培を両立してきた発電所です。</p>
+        </div>
+        <div class="en_point">
+          <h4>つくる、そして引き継ぐ</h4>
+          <p>市原では発電所を新しくつくり、宇都宮では実績のある発電所を引き継ぎます。保守点検は建設時から担ってきた株式会社グリーンシステムコーポレーションが続けて行い、営農者とともに長く安定して運営していきます。</p>
+        </div>
+        <div class="en_point">
+          <h4>景観と周辺への配慮</h4>
+          <p>パネルは濃紺で統一し、反射防止コーティングを施した製品を使っています。反射光が空の方向へ向かう角度で設置し、周辺への影響を抑えています。将来の撤去費用も計画的に積み立て、事業終了後は設備を撤去して土地を元に戻します。</p>
+        </div>
+      </div>
+
+      <div class="en_works">
+        <h4>発電所の様子<span>2026年3月</span></h4>
+        <div class="en_gallery en_gallery3">
+        <figure><picture><source srcset="./images/energy/u01_wheat.jpg.webp" type="image/webp"><img loading="lazy" width="1000" height="750" src="./images/energy/u01_wheat.jpg" alt="パネルの下で育つ小麦"></picture><figcaption>パネルの下で育つ小麦</figcaption></figure>
+        <figure><picture><source srcset="./images/energy/u02_field.jpg.webp" type="image/webp"><img loading="lazy" width="779" height="586" src="./images/energy/u02_field.jpg" alt="発電所の全景"></picture><figcaption>発電所の全景</figcaption></figure>
+        <figure><picture><source srcset="./images/energy/u03_panel.jpg.webp" type="image/webp"><img loading="lazy" width="1000" height="750" src="./images/energy/u03_panel.jpg" alt="反射を抑えた濃紺のパネル"></picture><figcaption>反射を抑えた濃紺のパネル</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="bdrSection en_table">
+        <div class="inner">
+          <div class="tableArea">
+            <dl><dt>名称</dt><dd>宇都宮市氷室町太陽光発電所</dd></dl>
+            <dl><dt>所在地</dt><dd>栃木県宇都宮市氷室町</dd></dl>
+            <dl><dt>出力</dt><dd>太陽電池 54.6kW／発電設備 41.3kW</dd></dl>
+            <dl><dt>作物</dt><dd>小麦（有機JAS認証）</dd></dl>
+            <dl><dt>営農</dt><dd>株式会社アグロエコロジー</dd></dl>
+            <dl><dt>保守点検</dt><dd>株式会社グリーンシステムコーポレーション</dd></dl>
+            <dl><dt>運転開始</dt><dd>2020年3月</dd></dl>
+            <dl><dt>当社への引き継ぎ</dt><dd>2027年1月（予定）</dd></dl>
+          </div>
+        </div>
+      </div>
+    </article>
   </section>
 
   <!-- これから -->
