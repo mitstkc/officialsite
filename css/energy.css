@@ -147,3 +147,7 @@
   .en_spec_q{padding:20px 20px 16px}
   .en_spec dl div{grid-template-columns:5.5em 1fr;gap:10px}
 }
+
+/* 横長のトップ画像（2:1）はトリミングせずに表示 */
+.en_hero_wide img{aspect-ratio:2/1;object-position:center}
+@media (max-width:768px){.en_hero_wide img{aspect-ratio:2/1}}
