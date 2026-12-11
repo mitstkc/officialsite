@@ -131,3 +131,19 @@
   .en_list{grid-template-columns:1fr}
   .en_gallery3{grid-template-columns:repeat(2,1fr)}
 }
+
+/* 詳細表：案A「四方よし」 4つの視点で2×2 */
+.en_spec{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#cfdcda;border-radius:8px;overflow:hidden}
+.en_spec_q{background:#fff;padding:24px 28px 20px}
+.energy h4.en_spec_h{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:0;border:0;font-size:15px;font-weight:500;letter-spacing:.08em;color:var(--en-ink)}
+.en_clover{flex:none;color:var(--en-green)}
+.en_spec_h small{margin-left:auto;font-size:11px;font-weight:300;color:var(--en-green);letter-spacing:.15em;text-transform:uppercase}
+.en_spec dl{margin:0}
+.en_spec dl div{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:7px 0;border-top:1px dashed #dbe5e3}
+.energy .en_spec dt{font-size:13px;line-height:1.7;color:var(--en-sub);font-weight:400}
+.energy .en_spec dd{margin:0;font-size:15px;line-height:1.7;color:var(--en-ink)}
+@media (max-width:768px){
+  .en_spec{grid-template-columns:1fr}
+  .en_spec_q{padding:20px 20px 16px}
+  .en_spec dl div{grid-template-columns:5.5em 1fr;gap:10px}
+}
