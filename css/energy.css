@@ -1,0 +1,117 @@
+/* 発電事業ページ（energy.html）専用 */
+.energy{
+  --en-green:#678e8a;
+  --en-green-pale:#eef3f2;
+  --en-ink:#242422;
+  --en-sub:#595959;
+  max-width:1080px;
+  margin:0 auto;
+  padding:0 6% 80px;
+  color:var(--en-ink);
+  font-family:"Noto Sans JP",sans-serif;
+  line-height:1.9;
+}
+.energy p{margin:0}
+
+/* イントロ */
+.en_intro{position:relative;padding:72px 0 56px;text-align:center}
+.en_leaf{position:absolute;top:24px;right:4%;width:72px;opacity:.25;transform:rotate(-18deg)}
+.en_catch{font-size:clamp(22px,3.4vw,34px);font-weight:500;letter-spacing:.08em;color:var(--en-green);margin-bottom:28px !important}
+.en_lead{max-width:760px;margin:0 auto !important;text-align:left;font-size:16px;font-weight:300}
+
+/* 見出し */
+.en_sec{padding:56px 0 0}
+.en_h2{font-size:22px;font-weight:500;letter-spacing:.1em;margin:0 0 32px;padding-left:16px;border-left:4px solid var(--en-green);line-height:1.4}
+
+/* 歩み */
+.en_timeline{list-style:none;margin:0;padding:0 0 0 8px;border-left:1px solid #cfdcda}
+.en_timeline li{position:relative;display:flex;gap:24px;padding:0 0 22px 24px;margin:0}
+.en_timeline li::before{content:"";position:absolute;left:-6px;top:10px;width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid var(--en-green)}
+.en_timeline li.en_now::before{background:var(--en-green)}
+.en_year{flex:0 0 110px;font-weight:500;color:var(--en-green)}
+.en_timeline p{font-weight:300}
+
+/* 発電所 */
+.en_plant{background:var(--en-green-pale);border-radius:6px;padding:40px 5%;margin-bottom:32px}
+.en_plant_head{display:flex;align-items:center;gap:24px;margin-bottom:32px}
+.en_plant_no{font-size:48px;font-weight:100;color:var(--en-green);line-height:1}
+.en_plant h3{font-size:22px;font-weight:500;margin:0;letter-spacing:.05em}
+.en_plant_sub{font-size:14px;color:var(--en-sub)}
+
+.en_figures{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px}
+.en_figures>div{background:#fff;border-radius:6px;padding:24px 16px;text-align:center}
+.en_num{font-size:34px;font-weight:300;color:var(--en-green);line-height:1.3}
+.en_num small{font-size:16px;margin-left:2px}
+.en_label{font-size:13px;color:var(--en-sub);line-height:1.6;margin-top:6px !important}
+
+.en_points{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:40px}
+.en_point h4{font-size:17px;font-weight:500;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid #cfdcda;letter-spacing:.05em}
+.en_point p{font-size:15px;font-weight:300}
+
+.en_table{background:#fff;border-radius:6px}
+.en_table .inner{padding:8px 24px}
+.en_link{text-align:right;margin-top:20px !important}
+.en_link a,.en_contact a{color:var(--en-green);text-decoration:none;border-bottom:1px solid currentColor}
+
+/* これから */
+.en_future p{font-weight:300;max-width:760px}
+.en_contact{margin-top:28px !important}
+.en_contact a{display:inline-block;border:1px solid var(--en-green);padding:10px 32px;border-radius:2px}
+.en_contact a:hover{background:var(--en-green);color:#fff}
+
+@media (max-width:768px){
+  .en_intro{padding:48px 0 32px}
+  .en_figures,.en_points{grid-template-columns:1fr}
+  .en_timeline li{flex-direction:column;gap:0}
+  .en_year{flex:none}
+  .en_plant{padding:28px 5%}
+  .en_plant_no{font-size:36px}
+  .en_plant h3{font-size:19px}
+}
+
+/* 共通CSSの section（フィルム背景）と ol/li の初期値を打ち消す */
+.energy section{background:none;background-color:transparent;max-width:none;padding-top:0;padding-bottom:0}
+.energy .en_sec{padding-top:56px}
+.energy .en_intro{padding:72px 0 56px}
+.energy ol{list-style:none;margin-bottom:0}
+.energy li{margin-bottom:0}
+.energy p,.energy li,.energy dd,.energy dt{font-size:15px}
+.energy .en_lead{font-size:16px}
+.energy .en_catch{font-size:clamp(22px,3.4vw,34px)}
+.energy .en_num{font-size:34px}
+.energy .en_num small{font-size:16px}
+.energy .en_label,.energy .en_plant_sub{font-size:13px}
+.energy .en_plant_no{font-size:48px}
+.energy h2.en_h2{font-size:22px;letter-spacing:.1em}
+.energy .tableArea dt{flex:0 0 30%}
+@media (max-width:768px){
+  .energy .en_intro{padding:48px 0 32px}
+  .energy .en_plant_no{font-size:36px}
+}
+
+/* 写真 */
+.energy figure{margin:0}
+.energy figure img{display:block;width:100%;height:auto}
+.energy figcaption{font-size:12px;color:var(--en-sub);margin-top:6px}
+.en_hero{margin:40px 0 0 !important}
+.en_hero img{aspect-ratio:21/9;object-fit:cover;border-radius:6px}
+.en_hero figcaption{text-align:right}
+
+.en_works{margin-bottom:40px}
+.en_works h4{font-size:17px;font-weight:500;margin:0 0 14px;letter-spacing:.05em}
+.en_works h4 span{font-size:13px;font-weight:300;color:var(--en-sub);margin-left:12px}
+.en_gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.en_gallery img{aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.en_gallery figcaption{text-align:center}
+
+.en_future_box{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:start}
+.en_berry img{aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+
+@media (max-width:768px){
+  .en_hero{margin-top:24px !important}
+  .en_hero img{aspect-ratio:4/3}
+  .en_gallery{grid-template-columns:repeat(2,1fr)}
+  .en_gallery figure:first-child{grid-column:1/-1}
+  .en_future_box{grid-template-columns:1fr;gap:28px}
+  .en_berry{max-width:320px}
+}
