@@ -3159,3 +3159,6 @@ picture{display:contents}
         padding-right: 8%;
     }
 }
+
+.head_nav .list>.item>a{white-space:nowrap}
+.head_nav .list>.item:has(>a[href="residence.html"]){min-width:124px}

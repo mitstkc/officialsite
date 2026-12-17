@@ -1,0 +1,12 @@
+/* レジデンス事業ページ（residence.html）専用。基本の見た目は energy.css を共用 */
+.residence .en_hero img{aspect-ratio:16/9;object-position:center 40%}
+.residence .rs_gallery{grid-template-columns:repeat(3,1fr);gap:12px}
+.residence .rs_gallery img{aspect-ratio:16/9}
+.residence .rs_box{grid-template-columns:1fr 380px}
+.residence .rs_ext img{aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+@media (max-width:768px){
+  .residence .en_hero img{aspect-ratio:4/3}
+  .residence .rs_gallery{grid-template-columns:repeat(2,1fr)}
+  .residence .rs_gallery figure:first-child{grid-column:auto}
+  .residence .rs_box{grid-template-columns:1fr}
+}

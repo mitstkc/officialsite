@@ -3158,3 +3158,7 @@ picture{display:contents}
         padding-right: 8%;
     }
 }
+
+/* メニュー項目を1行で表示（レジデンス事業追加に伴う） */
+.head_nav .list>.item>a{white-space:nowrap}
+.head_nav .list>.item:has(>a[href="residence.html"]){min-width:124px}
